@@ -1,1 +1,9 @@
 ﻿Coursera 3S1KKBS61GZR.pdf
+Week2-Lab/flan-dialogue-summary-checkpoint/
+Week2-Lab/peft-dialogue-summary-checkpoint-local/
+Week2-Lab/peft-dialogue-summary-checkpoint-from-s3/
+*.bin
+*.pt
+*.pth
+pytorch_model.bin
+adapter_model.bin

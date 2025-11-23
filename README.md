@@ -5,7 +5,7 @@ Summary
 - Notebooks cover: prompting and summarization (Week 1), fine-tuning and PEFT (Week 2), and reinforcement learning + detoxification (Week 3).
 
 Contents (top level)
-- `Coursera 3S1KKBS61GZR.pdf`, `W1.pdf`, `W2.pdf`, `W3.pdf` - course materials and lecture notes.
+- `W1.pdf`, `W2.pdf`, `W3.pdf` - course materials and lecture notes.
 - `Week1-Lab/` - notebook and resources for prompt-engineering and dialogue summarization examples.
 - `Week2-Lab/` - fine-tuning notebook, dataset, and model checkpoints (FLAN full checkpoint and PEFT adapters).
 - `Week3-Lab/` - notebook that fine-tunes FLAN-T5 with RL (PPO) and PEFT to reduce toxicity in generated summaries.
